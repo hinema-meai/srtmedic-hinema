@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.fixed.srt
+*.shifted.srt
+.pytest_cache/
+.coverage
