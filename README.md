@@ -191,6 +191,7 @@ tests/test_srtmedic.py           89 spec-based tests + 500-run fuzzer
 tests/fixtures/*.srt, *.vtt      sample subtitles used by tests (not counted)
 docs/EXPLAIN.ko.md               Korean line-by-line explanation (for rule R4)
 sprint_count.py                  official Code Olympics Sprint counter (not mine)
+demo/srtmedic-demo.mp4           demo video, 81.5 s, 1920×1080 (not counted)
 ```
 
-**Demo video (60–90 s, real CLI):** recorded from the commands in section 4 plus `shift` and `sprint_count.py`; link is added to the submission form and here once uploaded (`<DEMO_URL>` placeholder — fill in before submission).
+**Demo video (81.5 s, 1920×1080, real CLI output):** watch it at <https://drive.google.com/file/d/1nSZL1TehMIS2YY4gkEUcnJWaRLFCeLhZ/view> (Google Drive, opens in a browser without an account) or play/download `demo/srtmedic-demo.mp4` from this repository. Recorded from the commands in section 4 plus `shift` and `sprint_count.py`.
