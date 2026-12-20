@@ -194,4 +194,4 @@ sprint_count.py                  official Code Olympics Sprint counter (not mine
 demo/srtmedic-demo.mp4           demo video, 81.5 s, 1920×1080 (not counted)
 ```
 
-**Demo video (81.5 s, 1920×1080, real CLI output):** watch it at <https://drive.google.com/file/d/1nSZL1TehMIS2YY4gkEUcnJWaRLFCeLhZ/view> (Google Drive, opens in a browser without an account) or play/download `demo/srtmedic-demo.mp4` from this repository. Recorded from the commands in section 4 plus `shift` and `sprint_count.py`.
+**Demo video (81.5 s, 1920×1080, real CLI output):** watch it at <https://drive.google.com/file/d/1nSZL1TehMIS2YY4gkEUcnJWaRLFCeLhZ/view> (Google Drive, opens in a browser without an account) or download `demo/srtmedic-demo.mp4` from this repository. Recorded from the commands in section 4 plus `shift` and `sprint_count.py`.
